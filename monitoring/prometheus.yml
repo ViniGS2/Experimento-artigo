@@ -1,0 +1,16 @@
+# Prometheus: monitoramento contínuo do experimento (Seção 3.2, "Ferramental de Carga e Telemetria").
+# O CSV gerado por run_experiment.py é a fonte dos números do artigo; o Prometheus/Grafana serve
+# para acompanhar o experimento em tempo real e conferir as medições.
+global:
+  scrape_interval: 1s   # mesma granularidade de 1 s usada em [19]
+
+scrape_configs:
+  - job_name: gateway          # contadores do gateway do cenário em execução
+    static_configs:
+      - targets: ["127.0.0.1:8000"]
+  - job_name: rapl             # energia (RAPL) via measure/rapl_exporter.py
+    static_configs:
+      - targets: ["127.0.0.1:9101"]
+  - job_name: scaphandre       # opcional: se você preferir/rodar também o Scaphandre
+    static_configs:
+      - targets: ["127.0.0.1:8080"]

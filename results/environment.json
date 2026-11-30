@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-11-29T10:02:22",
+  "os": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "kernel": "6.18.44-fc-v880",
+  "python": "3.12.3",
+  "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "cpu_cores_logical": 1,
+  "cpu_cores_physical": 1,
+  "ram_gb": 4.2,
+  "cpu_governors": null,
+  "turbo_disabled": null,
+  "rapl_available": false,
+  "rapl_error": "/sys/class/powercap não existe (sem RAPL neste sistema)",
+  "rapl_domains": [],
+  "running_as_root": true,
+  "load_average_1min": 0.0,
+  "busy_background_processes": [],
+  "packages": {
+    "fastapi": "0.165.0",
+    "uvicorn": "0.54.0",
+    "httpx": "0.29.0",
+    "locust": "2.47.0",
+    "psutil": "7.2.2",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1"
+  },
+  "warnings": [
+    "Governador de frequência não identificado (VM/WSL?). Registre a configuração manualmente.",
+    "RAPL indisponível: /sys/class/powercap não existe (sem RAPL neste sistema). A energia não será medida."
+  ],
+  "experiment_parameters": {
+    "cmd": "run",
+    "scenarios": "A,B,B1,B2",
+    "loads": "low:4,medium:12,high:20",
+    "reps": 8,
+    "duration": 15.0,
+    "warmup": 5.0,
+    "cooldown": 2.0,
+    "seed": 1,
+    "out_dir": "results",
+    "resume": true,
+    "work_iterations": 2000,
+    "cache_ttl": 300,
+    "catalog_size": 1000,
+    "items_per_op": 10,
+    "zipf_s": 1.1,
+    "think_time": 0.05,
+    "rate_per_user": 1.0
+  }
+}
